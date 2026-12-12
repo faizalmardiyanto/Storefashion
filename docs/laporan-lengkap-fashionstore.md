@@ -668,93 +668,30 @@ flowchart LR
 
 <a id="gambar-41"></a>
 **Gambar 4.1: Skema Palet Warna & Tipografi Design System**
-```text
-+-------------------------------------------------------------------------+
-| FASHIONSTORE DESIGN SYSTEM TOKENS (Editorial Modern Fashion)            |
-+-------------------------------------------------------------------------+
-| COLORS:                                                                 |
-| [ #FAF9F7 ] bg-canvas    | [ #FFFFFF ] bg-surface | [ #F3F1ED ] bg-muted|
-| [ #18181B ] ink (Primary)| [ #9A5B36 ] accent     | [ #7C4728 ] hover   |
-| [ #15803D ] success      | [ #B45309 ] warning    | [ #B91C1C ] danger  |
-|-------------------------------------------------------------------------|
-| TYPOGRAPHY:                                                             |
-| - Display Heading : Playfair Display (Georgia Serif Fallback)           |
-| - Body & UI Table : Plus Jakarta Sans (System Sans-Serif Fallback)      |
-| - Corner Radius   : Card rounded-xl (12px), Button rounded-lg (8px)     |
-+-------------------------------------------------------------------------+
-```
+
+![Gambar 4.1: Skema Palet Warna dan Tipografi Design System FashionStore](./assets/gambar-4-1-design-system.svg)
 
 ### 4.3 Wireframe Antarmuka (Customer & Admin)
 
 <a id="gambar-42"></a>
 **Gambar 4.2: Wireframe Halaman Utama (Storefront Homepage)**
-```text
-+-----------------------------------------------------------------------+
-| [FashionStore]  [Katalog] [Pakaian] [Celana] [Sepatu] [Search] [Cart] |
-+-----------------------------------------------------------------------+
-|  HERO SECTION (2-Column Editorial Banner)                             |
-|  "Gaya Minimalis untuk Keseharian Modern"                             |
-|  [CTA: Jelajahi Katalog ->]                  [Foto Koleksi Editorial] |
-+-----------------------------------------------------------------------+
-|  KATEGORI PILIHAN: [Pakaian] [Celana] [Sepatu] [Tas] [Aksesoris]      |
-+-----------------------------------------------------------------------+
-|  PROMOTIONAL BANNER: [Koleksi Minimalis]     [Artisan Footwear Edit]  |
-+-----------------------------------------------------------------------+
-|  PRODUK UNGGULAN / TERBARU / PALING LARIS (Grid 4 Kolom Desktop)      |
-|  [Card 1]        [Card 2]        [Card 3]        [Card 4]             |
-+-----------------------------------------------------------------------+
-```
+
+![Gambar 4.2: Wireframe Halaman Utama Storefront Homepage](./assets/gambar-4-2-wireframe-homepage.svg)
 
 <a id="gambar-43"></a>
 **Gambar 4.3: Wireframe Halaman Katalog & Detail Produk**
-```text
-+--------------------+--------------------------------------------------+
-| FILTER SIDEBAR     | Search: [________]  Sort: [Terbaru            v] |
-| - Kategori         |--------------------------------------------------|
-| - Rentang Harga    | [Card 1]     [Card 2]     [Card 3]     [Card 4]  |
-| - Ukuran (S/M/L..) | Foto 3:4     Foto 3:4     Foto 3:4     Foto 3:4  |
-| - Warna (Swatches) | Nama, Harga (Rp), Rating Bintang                 |
-+--------------------+--------------------------------------------------+
 
-+-----------------------------------+-----------------------------------+
-| [Main Image 3:4]                  | Kategori > Nama Produk            |
-| [Thumb 1] [Thumb 2]               | â˜… 5.0 â€¢ 1 Ulasan â€¢ Rp289.000      |
-|                                   | Pilih Warna: (â— Putih) (â—‹ Navy)   |
-|                                   | Pilih Ukuran: [S] [M*] [L] [XL x] |
-|                                   | Stok tersedia: 22 unit            |
-|                                   | Qty: [-] [1] [+] [Tambah Cart]    |
-+-----------------------------------+-----------------------------------+
-```
+![Gambar 4.3: Wireframe Halaman Katalog dan Detail Produk](./assets/gambar-4-3-wireframe-catalog-detail.svg)
 
 <a id="gambar-44"></a>
 **Gambar 4.4: Wireframe Halaman Checkout & Pelacakan Pesanan**
-```text
-+----------------------------------------+------------------------------+
-| 1. ALAMAT PENGIRIMAN (Tersimpan/Baru)  | RINGKASAN PESANAN            |
-| 2. METODE PENGIRIMAN (Reguler/Express) | Item, Subtotal, Ongkos Kirim |
-| 3. METODE PEMBAYARAN SANDBOX           | TOTAL TAGIHAN  [Konfirmasi]  |
-+----------------------------------------+------------------------------+
 
-+-----------------------------------------------------------------------+
-| Order #FS-20261212-XXXXXX   Status: [SHIPPED]   Resi: JNE999888777    |
-| Timeline: (âœ“) Menunggu -> (âœ“) Dibayar -> (âœ“) Diproses -> (â—) Dikirim  |
-+-----------------------------------------------------------------------+
-```
+![Gambar 4.4: Wireframe Halaman Checkout dan Pelacakan Pesanan](./assets/gambar-4-4-wireframe-checkout-tracking.svg)
 
 <a id="gambar-45"></a>
 **Gambar 4.5: Wireframe Tata Letak Konsol Admin**
-```text
-+-------------------+---------------------------------------------------+
-| ADMIN SIDEBAR     | ADMIN CONSOLE                                     |
-| - Dashboard       | [Revenue] [Total Orders] [Customers] [Products]   |
-| - Produk & Varian |---------------------------------------------------|
-| - Inventaris      | Peringatan Low-Stock Alert                        |
-| - Pesanan         | Grafik Penjualan Harian                           |
-| - Pelanggan       |---------------------------------------------------|
-| - Moderasi Ulasan | Tabel Transaksi Terbaru / CRUD / Export CSV       |
-| - Laporan         |                                                   |
-+-------------------+---------------------------------------------------+
-```
+
+![Gambar 4.5: Wireframe Tata Letak Konsol Admin](./assets/gambar-4-5-wireframe-admin.svg)
 
 ### 4.4 Strategi Responsive Layout & Aset Visual
 
@@ -876,3 +813,4 @@ Seluruh sasaran bisnis dan teknis proyek **FashionStore** pada fase MVP telah te
 
 1. **Catatan Eksekusi Eksternal:** Push ke remote GitHub, provisioning server cloud/SSL live, dan pembuatan file rekaman video `.mp4` belum dieksekusi di luar lingkungan lokal ini dan disiapkan panduan lengkapnya untuk tim/pemilik proyek.
 2. **Rekomendasi Post-MVP:** Penambahan mesin kupon/promo, integrasi API tarif kurir nasional real-time (mis. RajaOngkir/Biteship), notifikasi email/WhatsApp transaksi, serta fitur *wishlist* dan poin loyalitas pelanggan.
+
