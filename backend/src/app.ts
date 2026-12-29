@@ -3,6 +3,7 @@ import express from 'express';
 import cors from 'cors';
 import helmet from 'helmet';
 import { env } from './config/env';
+import { prisma } from './db/prisma';
 import authRoutes from './routes/auth.routes';
 import profileRoutes from './routes/profile.routes';
 import catalogRoutes from './routes/catalog.routes';
@@ -36,8 +37,22 @@ export function createApp() {
     : path.resolve(process.cwd(), 'uploads');
   app.use('/uploads', express.static(uploadsRoot));
 
-  app.get('/api/v1/health', (_req, res) => {
-    return sendSuccess(res, { status: 'ok', service: 'fashionstore-api' });
+  app.get('/api/v1/health', async (_req, res) => {
+    try {
+      await prisma.$queryRaw`SELECT 1`;
+      return sendSuccess(res, {
+        status: 'ok',
+        service: 'fashionstore-api',
+        database: 'connected',
+      });
+    } catch (err) {
+      return sendError(
+        res,
+        `Database connection error: ${(err as Error).message}`,
+        500,
+        'DB_CONNECTION_ERROR'
+      );
+    }
   });
 
   app.use('/api/v1/auth', authRoutes);
