@@ -11,6 +11,7 @@ const authLimiter = rateLimit({
   max: 50,
   standardHeaders: true,
   legacyHeaders: false,
+  validate: { xForwardedForHeader: false },
   skip: () => process.env.NODE_ENV === 'test',
 });
 

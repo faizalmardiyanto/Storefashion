@@ -16,10 +16,12 @@ interface HomepageData {
 export function HomePage() {
   const [data, setData] = useState<HomepageData | null>(null);
   const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
 
   useEffect(() => {
     apiRequest<HomepageData>('/homepage')
       .then((res) => setData(res.data))
+      .catch((err) => setError((err as Error).message))
       .finally(() => setLoading(false));
   }, []);
 
@@ -38,6 +40,13 @@ export function HomePage() {
 
   return (
     <div className="space-y-16">
+      {error && (
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-6">
+          <div className="p-4 rounded-xl bg-red-50 border border-red-200 text-sm text-red-700">
+            Gagal memuat data katalog dari server API ({error}). Pastikan backend `/api/v1` dan `DATABASE_URL` aktif.
+          </div>
+        </div>
+      )}
       {/* Hero Section */}
       <section className="bg-ink text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">

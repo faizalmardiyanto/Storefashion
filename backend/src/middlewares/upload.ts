@@ -3,10 +3,16 @@ import path from 'path';
 import multer from 'multer';
 import { AppError } from '../utils/AppError';
 
-const uploadDir = process.env.VERCEL
+let uploadDir = process.env.VERCEL
   ? path.join('/tmp', 'uploads', 'products')
   : path.resolve(process.cwd(), 'uploads', 'products');
-fs.mkdirSync(uploadDir, { recursive: true });
+
+try {
+  fs.mkdirSync(uploadDir, { recursive: true });
+} catch {
+  uploadDir = path.join('/tmp', 'uploads', 'products');
+  fs.mkdirSync(uploadDir, { recursive: true });
+}
 
 const storage = multer.diskStorage({
   destination: (_req, _file, cb) => {
