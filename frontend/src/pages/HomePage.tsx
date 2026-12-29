@@ -80,14 +80,14 @@ export function HomePage() {
           <div className="grid grid-cols-2 gap-4">
             <div className="rounded-2xl overflow-hidden bg-zinc-800 aspect-[3/4]">
               <img
-                src="/uploads/products/kemeja-linen-1.svg"
+                src="/uploads/products/kemeja-linen-1.jpg"
                 alt="Koleksi Kemeja Linen"
                 className="w-full h-full object-cover"
               />
             </div>
             <div className="rounded-2xl overflow-hidden bg-zinc-800 aspect-[3/4] mt-6">
               <img
-                src="/uploads/products/tote-bag-1.svg"
+                src="/uploads/products/tote-bag-1.jpg"
                 alt="Koleksi Tote Bag Kulit"
                 className="w-full h-full object-cover"
               />

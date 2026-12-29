@@ -171,8 +171,8 @@ export async function runSeed() {
       basePrice: 289000,
       isFeatured: true,
       images: [
-        { url: '/uploads/products/kemeja-linen-1.svg', isPrimary: true },
-        { url: '/uploads/products/kemeja-linen-2.svg', isPrimary: false },
+        { url: '/uploads/products/kemeja-linen-1.jpg', isPrimary: true },
+        { url: '/uploads/products/kemeja-linen-2.jpg', isPrimary: false },
       ],
       variants: [
         { size: 'S', color: 'Putih Gading', sku: 'KMJ-LN-S-IVR', stock: 14 },
@@ -191,7 +191,7 @@ export async function runSeed() {
         'Blouse berbahan matte satin lembut dengan siluet jatuh yang elegan untuk gaya kerja maupun acara santai.',
       basePrice: 319000,
       isFeatured: true,
-      images: [{ url: '/uploads/products/blouse-sutra-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/blouse-sutra-1.jpg', isPrimary: true }],
       variants: [
         { size: 'S', color: 'Terracotta', sku: 'BLS-ST-S-TER', stock: 12 },
         { size: 'M', color: 'Terracotta', sku: 'BLS-ST-M-TER', stock: 18 },
@@ -206,7 +206,7 @@ export async function runSeed() {
         'Jaket denim 13 oz dengan jahitan kontras presisi dan saku dalam fungsional.',
       basePrice: 549000,
       isFeatured: false,
-      images: [{ url: '/uploads/products/jaket-denim-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/jaket-denim-1.jpg', isPrimary: true }],
       variants: [
         { size: 'M', color: 'Navy', sku: 'JKT-DM-M-NVY', stock: 10 },
         { size: 'L', color: 'Navy', sku: 'JKT-DM-L-NVY', stock: 3 },
@@ -221,7 +221,7 @@ export async function runSeed() {
         'Celana chino berbahan cotton twill elastis dengan potongan rapi dan saku koin tersembunyi.',
       basePrice: 349000,
       isFeatured: true,
-      images: [{ url: '/uploads/products/chino-slim-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/chino-slim-1.jpg', isPrimary: true }],
       variants: [
         { size: 'M', color: 'Cokelat Tua', sku: 'CLN-CH-M-BRN', stock: 20 },
         { size: 'L', color: 'Cokelat Tua', sku: 'CLN-CH-L-BRN', stock: 15 },
@@ -237,7 +237,7 @@ export async function runSeed() {
         'Kulot lipit pinggang tinggi dengan bahan flowy anti-kusut yang nyaman dipakai sepanjang hari.',
       basePrice: 299000,
       isFeatured: false,
-      images: [{ url: '/uploads/products/culotte-pleated-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/culotte-pleated-1.jpg', isPrimary: true }],
       variants: [
         { size: 'S', color: 'Sage', sku: 'CLN-KL-S-SAG', stock: 14 },
         { size: 'M', color: 'Sage', sku: 'CLN-KL-M-SAG', stock: 18 },
@@ -252,7 +252,7 @@ export async function runSeed() {
         'Sneakers kulit full-grain dengan sol karet ringan dan insole empuk berdaya serap tinggi.',
       basePrice: 649000,
       isFeatured: true,
-      images: [{ url: '/uploads/products/sneakers-kulit-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/sneakers-kulit-1.jpg', isPrimary: true }],
       variants: [
         { size: '39', color: 'Putih Gading', sku: 'SPT-SN-39-IVR', stock: 8 },
         { size: '40', color: 'Putih Gading', sku: 'SPT-SN-40-IVR', stock: 15 },
@@ -268,7 +268,7 @@ export async function runSeed() {
         'Loafers suede lembut dengan konstruksi fleksibel untuk tampilan smart-casual berkelas.',
       basePrice: 699000,
       isFeatured: false,
-      images: [{ url: '/uploads/products/loafers-suede-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/loafers-suede-1.jpg', isPrimary: true }],
       variants: [
         { size: '40', color: 'Cokelat Tua', sku: 'SPT-LF-40-BRN', stock: 7 },
         { size: '41', color: 'Cokelat Tua', sku: 'SPT-LF-41-BRN', stock: 10 },
@@ -283,7 +283,7 @@ export async function runSeed() {
         'Tote bag lapang dengan kompartemen laptop 14 inci, penutup magnet, dan tali bahu ergonomis.',
       basePrice: 459000,
       isFeatured: true,
-      images: [{ url: '/uploads/products/tote-bag-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/tote-bag-1.jpg', isPrimary: true }],
       variants: [
         { size: 'One Size', color: 'Cokelat Tua', sku: 'TAS-TT-OS-BRN', stock: 19 },
         { size: 'One Size', color: 'Hitam', sku: 'TAS-TT-OS-BLK', stock: 24 },
@@ -297,7 +297,7 @@ export async function runSeed() {
         'Tas selempang ringkas tahan percikan air dengan kompartemen organizer harian.',
       basePrice: 329000,
       isFeatured: false,
-      images: [{ url: '/uploads/products/crossbody-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/crossbody-1.jpg', isPrimary: true }],
       variants: [
         { size: 'One Size', color: 'Navy', sku: 'TAS-CB-OS-NVY', stock: 16 },
         { size: 'One Size', color: 'Hitam', sku: 'TAS-CB-OS-BLK', stock: 14 },
@@ -311,7 +311,7 @@ export async function runSeed() {
         'Ikat pinggang kulit asli dengan gesper kuningan matte tahan karat.',
       basePrice: 219000,
       isFeatured: false,
-      images: [{ url: '/uploads/products/ikat-pinggang-1.svg', isPrimary: true }],
+      images: [{ url: '/uploads/products/ikat-pinggang-1.jpg', isPrimary: true }],
       variants: [
         { size: 'M', color: 'Cokelat Tua', sku: 'AKS-BL-M-BRN', stock: 20 },
         { size: 'L', color: 'Hitam', sku: 'AKS-BL-L-BLK', stock: 18 },

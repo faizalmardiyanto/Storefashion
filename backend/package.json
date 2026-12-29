@@ -12,6 +12,7 @@
     "db:push": "prisma db push",
     "db:generate": "prisma generate",
     "db:seed": "tsx prisma/seed.ts",
+    "db:update-images": "tsx prisma/updateProductImages.ts",
     "test": "vitest run"
   },
   "dependencies": {

@@ -299,7 +299,7 @@ export function AdminProductsPage() {
                     <td className="p-4">
                       <div className="flex items-center gap-3">
                         <img
-                          src={p.images[0]?.imageUrl || '/uploads/products/kemeja-linen-1.svg'}
+                          src={p.images[0]?.imageUrl || '/uploads/products/kemeja-linen-1.jpg'}
                           alt=""
                           className="w-10 h-12 rounded-lg object-cover bg-muted"
                         />
